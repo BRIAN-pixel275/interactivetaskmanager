@@ -1,0 +1,95 @@
+*body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    text-align: center;
+    color: #333;
+}
+#task-container {
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+#task-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+#add-task-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+#add-task-btn:hover {
+    background-color: #218838;
+}
+#task-list {
+    list-style-type: none;
+    padding: 0;
+}
+#task-list li {
+    background-color: #f8f9fa;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#task-list li button {
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+#task-list li button:hover {
+    background-color: #c82333;
+}
+.completed {
+    text-decoration: line-through;
+    color: #6c757d;
+}
+@media screen and (max-width: 480px) {
+    #task-container {
+        width: 90%;
+        padding: 10px;
+    }
+    #add-task-btn {
+        padding: 8px;
+    }
+    #task-list li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    #task-list li button {
+        margin-top: 5px;
+    }
+    #task-list li.completed {
+        text-decoration: none;
+        color: #6c757d;
+    }
+    #task-list li.completed button {
+        display: none;
+    }
+    #task-list li.completed::after {
+        content: " (Completed)";
+        color: #6c757d;
+        font-size: 0.9em;
+    }
+
+    
+}
